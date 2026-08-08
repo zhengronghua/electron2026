@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Nexus-Editor"
+		},
+		{
+			"path": "../company-wechat/electron-react-python"
+		}
+	],
+	"settings": {}
+}

@@ -1,0 +1,2 @@
+# PyInstaller bundles the Python service into a standalone executable.
+pyinstaller>=6.0
